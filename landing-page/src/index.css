@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@500;700&family=Patrick+Hand&display=swap");
+
+:root {
+  --sky-1: #c8f2ff;
+  --sky-2: #ffe7f7;
+  --sky-3: #fff6c6;
+  --ink-strong: #27315d;
+  --ink-soft: #4f5885;
+  --paper-strong: rgba(255, 255, 255, 0.92);
+  --line-soft: #cbd7f2;
+  --line-strong: #9fb8eb;
+  --mint: #9df5d2;
+  --sun: #ffd96f;
+  --berry: #ff8ec4;
+  --aqua: #91e7ff;
+  --lavender: #cbb8ff;
+
+  --font-heading: "Baloo 2", "Trebuchet MS", sans-serif;
+  --font-body: "Nunito", "Segoe UI", sans-serif;
+  --font-accent: "Patrick Hand", "Comic Sans MS", cursive;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink-soft);
+  background:
+    radial-gradient(circle at 5% 6%, rgba(255, 169, 90, 0.42), transparent 36%),
+    radial-gradient(
+      circle at 90% 2%,
+      rgba(113, 223, 255, 0.4),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 85% 80%,
+      rgba(212, 184, 255, 0.36),
+      transparent 40%
+    ),
+    linear-gradient(180deg, var(--sky-1), var(--sky-2) 60%, var(--sky-3));
+  background-attachment: fixed;
+}
+
+a {
+  color: inherit;
+}
